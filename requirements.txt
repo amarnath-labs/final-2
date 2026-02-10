@@ -1,0 +1,36 @@
+# Euron Recruitment Agent - FREE OpenRouter Setup
+# Updated with HuggingFace for FREE embeddings
+
+# Core Streamlit and UI
+streamlit==1.32.0
+matplotlib==3.8.2
+
+# PDF Processing
+pypdf2==3.0.1
+pdfplumber>=0.9.0
+
+# HTTP requests for OpenRouter API
+requests>=2.31.0
+httpx>=0.24.0
+httpx-sse==0.4.3
+
+# LangChain
+langchain==0.1.20
+langchain-openai==0.1.6
+langgraph-sdk==0.3.4
+langchain-community
+
+# FREE Embeddings (HuggingFace)
+langchain-huggingface
+sentence-transformers
+
+# Data Processing
+pandas>=2.0.0
+
+# Vector Database
+faiss-cpu==1.7.4
+
+# Utilities
+importlib-metadata==8.7.1
+pydantic-settings==2.12.0
+python-dotenv>=1.0.0
